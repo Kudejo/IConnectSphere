@@ -22,7 +22,8 @@ namespace ConnectSphere.Services
         public async Task<ServiceResponse<Customer>> AddCustomer(CustomerCreateDto request)
         {
             var response = new ServiceResponse<Customer>();
-            try {
+            try 
+            {
                 var newCustomer = _mapper.Map<Customer>(request);
                 newCustomer.User = await _context.Users
                     .FirstOrDefaultAsync(u => u.Id == GetUserId());

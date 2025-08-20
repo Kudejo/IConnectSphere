@@ -8,5 +8,7 @@
         public UserRole Role { get; set; } = UserRole.Customer;
         public vendor? Vendor { get; set; }
         public Customer? Customer { get; set; }
+        public List<Post>? Post { get; set; } = new List<Post>();
+        public List<Comment>? Comment { get; set; } = new List<Comment>();
     }
 }

@@ -1,4 +1,4 @@
-namespace ConnectSphere.Models
+namespace ConnectSphere.Models.Blog
 {
     public class Category
     {

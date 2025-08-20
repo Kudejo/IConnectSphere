@@ -5,6 +5,8 @@ global using ConnectSphere.Models;
 global using ConnectSphere.Models.E_store;
 global using Microsoft.EntityFrameworkCore; // Add this line
 global using Microsoft.EntityFrameworkCore.Sqlite;
+global using ConnectSphere.Dtos.Blog;
+global using ConnectSphere.Models.Blog;
 using ConnectSphere.Controllers;
 using ConnectSphere.Data;
 using ConnectSphere.Services;
@@ -45,6 +47,7 @@ builder.Services.AddAutoMapper(cfg => cfg.AddMaps(typeof(Program).Assembly));
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<IAuthRepository, AuthRepository>();
 builder.Services.AddScoped<ICommerceService, CommerceService>();
+builder.Services.AddScoped<IBlogService, BlogService>();
 
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
